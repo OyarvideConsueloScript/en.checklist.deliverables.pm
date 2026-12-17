@@ -1,6 +1,6 @@
-# product-checklists-en
+# en.checklist.deliverables.pm
 
-English checklists to review product deliverables before sharing them: **PRD, user stories, acceptance criteria and initiative one-pager**. Designed for manufacturing and production-process teams in Latin America, but useful in any context.
+Checklists to review product deliverables before sharing them: **PRD, user stories, acceptance criteria and initiative one-pager**. Designed for manufacturing and production-process teams in Latin America, but useful in any context.
 
 By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
@@ -17,8 +17,8 @@ By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Produ
 3. Fix things before sharing.
 
 ## Related
-- [manufacturing-prd-en](https://github.com/OyarvideConsueloScript/manufacturing-prd-en): PRD template with a complete example.
-- [plant-ux-discovery-en](https://github.com/OyarvideConsueloScript/plant-ux-discovery-en): interviews, process maps and stakeholder maps.
+- [en.prd.manufacture](https://github.com/OyarvideConsueloScript/en.prd.manufacture): PRD template with a complete example.
+- [en.ux.discovery.manufacture](https://github.com/OyarvideConsueloScript/en.ux.discovery.manufacture): interviews, process maps and stakeholder maps.
 
 ## Contributing
 Corrections, translations and examples are welcome: open an *issue* or a *pull request*.
