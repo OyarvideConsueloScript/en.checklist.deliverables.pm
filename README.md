@@ -4,8 +4,6 @@ English checklists to review product deliverables before sharing them: **PRD, us
 
 By [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Product Management · Agile · Data · UX · Manufacturing & Tech.
 
-*English version of `checklists-producto-es`.*
-
 | File | When to use it |
 |---|---|
 | [`prd.md`](prd.md) | Before sharing a PRD with engineering, the plant or management. |
